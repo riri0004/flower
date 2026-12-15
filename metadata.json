@@ -1,0 +1,6 @@
+{
+  "name": "Crimson Letter Rose",
+  "description": "An interactive 3D sculpture of a blooming rose woven from vibrant red bricks, velvet petals, and glowing 'I Love You' typography.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
